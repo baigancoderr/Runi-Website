@@ -1,0 +1,5 @@
+/* index.css ya global.css */
+.stroke-white-strong {
+  -webkit-text-stroke: 2px #ffffff;
+  paint-order: stroke fill;
+}

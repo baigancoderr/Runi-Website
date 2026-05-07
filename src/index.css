@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-feast: FeastFlash, sans-serif;
+  --font-murder: Murderer, sans-serif;
+}
+
+@font-face {
+  font-family: "FeastFlash";
+  src: url("./assets/fonts/FEASFBRG.TTF") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Murderer";
+  src: url("./assets/fonts/youmurdererbb_reg.otf") format("opentype");
+  font-weight: 100 !important;
+}
+
+body{
+  background: #000;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  /* overflow: hidden; */
+}
+
+
+
+
+/* 🔥 BASE WHITE STROKE */
+.stroke-text {
+  -webkit-text-stroke: 0.5px white;
+}
+
+/* 🔥 ACTIVE STATE */
+.active-link {
+  font-size: 1.9rem; 
+  background: linear-gradient(
+    180deg,
+    rgba(255, 0, 0, 0.63) 35%,
+    rgba(153, 0, 0, 0.63) 72.5%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 0.5px white;
+}
+
+/* 🔥 HOVER STATE */
+.hover-link:hover {
+  font-size: 1.9rem; /* text-3xl */
+  background: linear-gradient(
+    180deg,
+    rgba(255, 0, 0, 0.63) 35%,
+    rgba(153, 0, 0, 0.63) 72.5%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 0.5px white;
+}
+.stroke-strong {
+  -webkit-text-stroke: 1px #ffffff;
+  paint-order: stroke fill;
+}
+
+/* 🔥 MOBILE MENU ACTIVE STATE */
+.gradient-text {
+  color: #ff0000;
+}
+
+/* 🔥 MOBILE MENU HOVER STATE */
+.hover-gradient:hover {
+  color: #ff0000;
+}
+
+/* 🔥 BUTTON HOVER ANIMATIONS */
+button:hover {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+@keyframes buttonGlow {
+  0% {
+    box-shadow: 0 0 5px rgba(255, 102, 85, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(255, 102, 85, 0.6);
+  }
+  100% {
+    box-shadow: 0 0 5px rgba(255, 102, 85, 0.3);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
